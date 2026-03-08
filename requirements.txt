@@ -1,0 +1,12 @@
+# Core Dependencies
+torch>=2.0
+torchvision>=0.15
+numpy>=1.24
+matplotlib>=3.7
+pyyaml>=6.0
+
+# Optional: For evaluation metrics
+scikit-learn>=1.2
+
+# Development Dependencies (install separately)
+# pip install pytest flake8 black

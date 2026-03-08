@@ -1,0 +1,75 @@
+# Dataset (too large for GitHub, download separately)
+dataset-resized/
+
+# Trained model weights
+*.pth
+*.pt
+*.onnx
+
+# Training output directories
+Resnet_50_training_results/
+Resnet_50_CA_results/
+GUSS_training_results/
+*_results/
+
+# NumPy history files (generated during training)
+*.npy
+
+# Generated images
+*.png
+!docs/images/*.png
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Distribution
+*.manifest
+*.spec

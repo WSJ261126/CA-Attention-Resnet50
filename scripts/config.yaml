@@ -1,0 +1,63 @@
+# CA-ResNet-50 Training Configuration
+# =====================================
+
+# Dataset Settings
+dataset:
+  path: "dataset-resized"  # Relative to project root
+  num_classes: 6
+  train_split: 0.8
+  image_size: 224
+
+# Data Augmentation
+augmentation:
+  train:
+    resize: 256
+    random_crop_scale: [0.4, 1.0]
+    horizontal_flip: true
+    vertical_flip: false  # Set true for trash classification
+    rotation: 20          # Degrees, set 45 for CA version
+    color_jitter:
+      brightness: 0.3
+      contrast: 0.3
+      saturation: 0.3
+      hue: 0.1
+  val:
+    resize: 256
+    center_crop: 224
+
+# MixUp Augmentation
+mixup:
+  enabled: true
+  alpha: 1.0
+
+# Model Settings
+model:
+  dropout_prob: 0.2
+  ca_reduction: 32  # Coordinate Attention reduction ratio
+
+# Training Settings
+train:
+  batch_size: 64
+  epochs: 200
+  lr: 0.001
+  weight_decay: 0.01
+  grad_clip: 10.0
+  num_workers: 2
+  pin_memory: true
+  seed: 42
+
+# Learning Rate Scheduler
+scheduler:
+  warmup_epochs: 5
+  warmup_start_factor: 0.001
+  cosine_eta_min: 0.00001
+
+# Mixed Precision Training
+amp:
+  enabled: true
+
+# Saving Settings
+save:
+  baseline_dir: "Resnet_50_training_results"
+  ca_dir: "Resnet_50_CA_results"
+  save_best_only: true
