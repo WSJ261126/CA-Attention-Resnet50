@@ -18,6 +18,9 @@ GUSS_training_results/
 # Generated images
 *.png
 !docs/images/*.png
+!results/*.png
+!results/baseline/*.png
+!results/ca_model/*.png
 
 # Python cache
 __pycache__/
